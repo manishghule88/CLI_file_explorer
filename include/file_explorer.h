@@ -10,6 +10,10 @@ class CliFileExplorer {
         void start();
 
     private:
+    std::string mDefaultPath = "D:/CLI_file_explorer";
+
+    void showCommandMenu();
+    void showFiles();
 };
 
 #endif
